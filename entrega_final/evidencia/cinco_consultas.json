@@ -1,0 +1,437 @@
+[
+  {
+    "nombre": "costos",
+    "cql": "SELECT event_date,service,daily_cost_usd,requests FROM cloud_analytics_final.org_daily_usage_by_service WHERE org_id=%s AND event_date >= %s AND event_date <= %s",
+    "parametros": [
+      "org_0lvsnujz",
+      "2025-08-18",
+      "2025-08-31"
+    ],
+    "filas": [
+      {
+        "event_date": "2025-08-18",
+        "service": "database",
+        "daily_cost_usd": 1.3853,
+        "requests": 0.0
+      },
+      {
+        "event_date": "2025-08-19",
+        "service": "analytics",
+        "daily_cost_usd": 36.5707,
+        "requests": 475.0
+      },
+      {
+        "event_date": "2025-08-19",
+        "service": "database",
+        "daily_cost_usd": 12.3969,
+        "requests": 245.0
+      },
+      {
+        "event_date": "2025-08-19",
+        "service": "storage",
+        "daily_cost_usd": 3.9872,
+        "requests": 260.0
+      },
+      {
+        "event_date": "2025-08-20",
+        "service": "database",
+        "daily_cost_usd": 24.7141,
+        "requests": 484.0
+      },
+      {
+        "event_date": "2025-08-20",
+        "service": "storage",
+        "daily_cost_usd": 9.4223,
+        "requests": 478.0
+      },
+      {
+        "event_date": "2025-08-21",
+        "service": "database",
+        "daily_cost_usd": 12.7963,
+        "requests": 219.0
+      },
+      {
+        "event_date": "2025-08-21",
+        "service": "storage",
+        "daily_cost_usd": 5.9824,
+        "requests": 350.0
+      },
+      {
+        "event_date": "2025-08-22",
+        "service": "analytics",
+        "daily_cost_usd": 48.1036,
+        "requests": 634.0
+      },
+      {
+        "event_date": "2025-08-22",
+        "service": "database",
+        "daily_cost_usd": 1.759,
+        "requests": 0.0
+      },
+      {
+        "event_date": "2025-08-22",
+        "service": "storage",
+        "daily_cost_usd": 2.6725,
+        "requests": 113.0
+      },
+      {
+        "event_date": "2025-08-23",
+        "service": "analytics",
+        "daily_cost_usd": 1.0106,
+        "requests": 0.0
+      },
+      {
+        "event_date": "2025-08-23",
+        "service": "database",
+        "daily_cost_usd": 20.6905,
+        "requests": 415.0
+      },
+      {
+        "event_date": "2025-08-23",
+        "service": "storage",
+        "daily_cost_usd": 6.6833,
+        "requests": 369.0
+      },
+      {
+        "event_date": "2025-08-24",
+        "service": "analytics",
+        "daily_cost_usd": 20.2177,
+        "requests": 264.0
+      },
+      {
+        "event_date": "2025-08-24",
+        "service": "database",
+        "daily_cost_usd": 16.2672,
+        "requests": 268.0
+      },
+      {
+        "event_date": "2025-08-25",
+        "service": "database",
+        "daily_cost_usd": 1.2849,
+        "requests": 0.0
+      },
+      {
+        "event_date": "2025-08-25",
+        "service": "storage",
+        "daily_cost_usd": 2.8572,
+        "requests": 125.0
+      },
+      {
+        "event_date": "2025-08-26",
+        "service": "analytics",
+        "daily_cost_usd": 32.7179,
+        "requests": 449.0
+      },
+      {
+        "event_date": "2025-08-26",
+        "service": "database",
+        "daily_cost_usd": 6.3567,
+        "requests": 124.0
+      },
+      {
+        "event_date": "2025-08-27",
+        "service": "database",
+        "daily_cost_usd": 8.1754,
+        "requests": 123.0
+      },
+      {
+        "event_date": "2025-08-27",
+        "service": "storage",
+        "daily_cost_usd": 8.0585,
+        "requests": 356.0
+      },
+      {
+        "event_date": "2025-08-28",
+        "service": "analytics",
+        "daily_cost_usd": 19.8933,
+        "requests": 268.0
+      },
+      {
+        "event_date": "2025-08-28",
+        "service": "database",
+        "daily_cost_usd": 13.787,
+        "requests": 254.0
+      },
+      {
+        "event_date": "2025-08-28",
+        "service": "storage",
+        "daily_cost_usd": 2.3177,
+        "requests": 108.0
+      },
+      {
+        "event_date": "2025-08-29",
+        "service": "analytics",
+        "daily_cost_usd": 235.7677,
+        "requests": 390.0
+      },
+      {
+        "event_date": "2025-08-29",
+        "service": "database",
+        "daily_cost_usd": 8.3471,
+        "requests": 124.0
+      },
+      {
+        "event_date": "2025-08-29",
+        "service": "storage",
+        "daily_cost_usd": 3.6217,
+        "requests": 132.0
+      },
+      {
+        "event_date": "2025-08-30",
+        "service": "database",
+        "daily_cost_usd": 5.9209,
+        "requests": 105.0
+      },
+      {
+        "event_date": "2025-08-30",
+        "service": "storage",
+        "daily_cost_usd": 6.8576,
+        "requests": 350.0
+      },
+      {
+        "event_date": "2025-08-31",
+        "service": "analytics",
+        "daily_cost_usd": 11.979,
+        "requests": 115.0
+      },
+      {
+        "event_date": "2025-08-31",
+        "service": "database",
+        "daily_cost_usd": 14.4223,
+        "requests": 261.0
+      },
+      {
+        "event_date": "2025-08-31",
+        "service": "storage",
+        "daily_cost_usd": 8.6868,
+        "requests": 371.0
+      }
+    ]
+  },
+  {
+    "nombre": "ranking",
+    "cql": "SELECT service,costo_14d FROM cloud_analytics_final.top_services_14d WHERE org_id=%s AND fecha_corte=%s LIMIT 5",
+    "parametros": [
+      "org_0lvsnujz",
+      "2025-08-31"
+    ],
+    "filas": [
+      {
+        "service": "analytics",
+        "costo_14d": 406.2605
+      },
+      {
+        "service": "database",
+        "costo_14d": 148.3036
+      },
+      {
+        "service": "storage",
+        "costo_14d": 61.1472
+      }
+    ]
+  },
+  {
+    "nombre": "soporte",
+    "cql": "SELECT ticket_date,ticket_count,sla_breach_count,sla_breach_rate FROM cloud_analytics_final.tickets_by_org_date WHERE org_id=%s AND severity='critical' AND ticket_date >= %s AND ticket_date <= %s",
+    "parametros": [
+      "org_w3zp08j3",
+      "2025-08-02",
+      "2025-08-31"
+    ],
+    "filas": [
+      {
+        "ticket_date": "2025-08-08",
+        "ticket_count": 1,
+        "sla_breach_count": 0,
+        "sla_breach_rate": 0.0
+      },
+      {
+        "ticket_date": "2025-08-23",
+        "ticket_count": 1,
+        "sla_breach_count": 0,
+        "sla_breach_rate": 0.0
+      }
+    ]
+  },
+  {
+    "nombre": "revenue",
+    "cql": "SELECT month,subtotal_usd,credits_usd,taxes_usd,revenue_usd FROM cloud_analytics_final.revenue_by_org_month WHERE org_id=%s",
+    "parametros": [
+      "org_0lvsnujz"
+    ],
+    "filas": [
+      {
+        "month": "2025-06-01",
+        "subtotal_usd": 2.00035,
+        "credits_usd": 0.0,
+        "taxes_usd": 0.420067,
+        "revenue_usd": 2.420418
+      },
+      {
+        "month": "2025-07-01",
+        "subtotal_usd": 1692.680712,
+        "credits_usd": 22.21338,
+        "taxes_usd": 355.466969,
+        "revenue_usd": 2025.934301
+      },
+      {
+        "month": "2025-08-01",
+        "subtotal_usd": 676.372885,
+        "credits_usd": 0.0,
+        "taxes_usd": 142.043616,
+        "revenue_usd": 818.416501
+      }
+    ]
+  },
+  {
+    "nombre": "genai",
+    "cql": "SELECT event_date,tokens_totales,costo_estimado_usd FROM cloud_analytics_final.genai_tokens_by_org_date WHERE org_id=%s AND event_date >= %s AND event_date <= %s",
+    "parametros": [
+      "org_253j2d54",
+      "2025-07-18",
+      "2025-08-31"
+    ],
+    "filas": [
+      {
+        "event_date": "2025-07-20",
+        "tokens_totales": 2412,
+        "costo_estimado_usd": 16.736
+      },
+      {
+        "event_date": "2025-07-21",
+        "tokens_totales": 1407,
+        "costo_estimado_usd": 23.4012
+      },
+      {
+        "event_date": "2025-07-22",
+        "tokens_totales": 2735,
+        "costo_estimado_usd": 50.0148
+      },
+      {
+        "event_date": "2025-07-23",
+        "tokens_totales": 1979,
+        "costo_estimado_usd": 2.3286
+      },
+      {
+        "event_date": "2025-07-25",
+        "tokens_totales": 2382,
+        "costo_estimado_usd": 13.3776
+      },
+      {
+        "event_date": "2025-07-26",
+        "tokens_totales": 2904,
+        "costo_estimado_usd": 36.542
+      },
+      {
+        "event_date": "2025-07-27",
+        "tokens_totales": 3858,
+        "costo_estimado_usd": 3.1891
+      },
+      {
+        "event_date": "2025-07-28",
+        "tokens_totales": 2821,
+        "costo_estimado_usd": 14.0568
+      },
+      {
+        "event_date": "2025-08-01",
+        "tokens_totales": 2542,
+        "costo_estimado_usd": 19.4758
+      },
+      {
+        "event_date": "2025-08-02",
+        "tokens_totales": 2519,
+        "costo_estimado_usd": 3.2833
+      },
+      {
+        "event_date": "2025-08-03",
+        "tokens_totales": 875,
+        "costo_estimado_usd": 14.9826
+      },
+      {
+        "event_date": "2025-08-05",
+        "tokens_totales": 1826,
+        "costo_estimado_usd": 10.2542
+      },
+      {
+        "event_date": "2025-08-07",
+        "tokens_totales": 2313,
+        "costo_estimado_usd": 18.1484
+      },
+      {
+        "event_date": "2025-08-08",
+        "tokens_totales": 1740,
+        "costo_estimado_usd": 19.8025
+      },
+      {
+        "event_date": "2025-08-09",
+        "tokens_totales": 1942,
+        "costo_estimado_usd": 38.8071
+      },
+      {
+        "event_date": "2025-08-11",
+        "tokens_totales": 2869,
+        "costo_estimado_usd": 17.1506
+      },
+      {
+        "event_date": "2025-08-12",
+        "tokens_totales": 2390,
+        "costo_estimado_usd": 13.7692
+      },
+      {
+        "event_date": "2025-08-16",
+        "tokens_totales": 3133,
+        "costo_estimado_usd": 2.4129
+      },
+      {
+        "event_date": "2025-08-17",
+        "tokens_totales": 3742,
+        "costo_estimado_usd": 26.6264
+      },
+      {
+        "event_date": "2025-08-19",
+        "tokens_totales": 1307,
+        "costo_estimado_usd": 2.0229
+      },
+      {
+        "event_date": "2025-08-20",
+        "tokens_totales": 1750,
+        "costo_estimado_usd": 15.1792
+      },
+      {
+        "event_date": "2025-08-21",
+        "tokens_totales": 2035,
+        "costo_estimado_usd": 40.9993
+      },
+      {
+        "event_date": "2025-08-22",
+        "tokens_totales": 2312,
+        "costo_estimado_usd": 23.8477
+      },
+      {
+        "event_date": "2025-08-23",
+        "tokens_totales": 1917,
+        "costo_estimado_usd": 20.5591
+      },
+      {
+        "event_date": "2025-08-24",
+        "tokens_totales": 3434,
+        "costo_estimado_usd": 49.3459
+      },
+      {
+        "event_date": "2025-08-28",
+        "tokens_totales": 1977,
+        "costo_estimado_usd": 11.4798
+      },
+      {
+        "event_date": "2025-08-30",
+        "tokens_totales": 2589,
+        "costo_estimado_usd": 19.2464
+      },
+      {
+        "event_date": "2025-08-31",
+        "tokens_totales": 1012,
+        "costo_estimado_usd": 13.5647
+      }
+    ]
+  }
+]

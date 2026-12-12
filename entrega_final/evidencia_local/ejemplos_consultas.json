@@ -1,0 +1,49 @@
+[
+  {
+    "consulta": "costos",
+    "parametros": [
+      "org_0lvsnujz",
+      "2025-08-18",
+      "2025-08-31"
+    ],
+    "filas_esperadas_spark": 33,
+    "estado": "Control local; pendiente ejecuci\u00f3n real en Astra"
+  },
+  {
+    "consulta": "ranking",
+    "parametros": [
+      "org_0lvsnujz",
+      "2025-08-31"
+    ],
+    "filas_esperadas_spark": 3,
+    "estado": "Control local; pendiente ejecuci\u00f3n real en Astra"
+  },
+  {
+    "consulta": "soporte",
+    "parametros": [
+      "org_w3zp08j3",
+      "2025-08-02",
+      "2025-08-31"
+    ],
+    "filas_esperadas_spark": 2,
+    "estado": "Control local; pendiente ejecuci\u00f3n real en Astra"
+  },
+  {
+    "consulta": "revenue",
+    "parametros": [
+      "org_0lvsnujz"
+    ],
+    "filas_esperadas_spark": 3,
+    "estado": "Control local; pendiente ejecuci\u00f3n real en Astra"
+  },
+  {
+    "consulta": "genai",
+    "parametros": [
+      "org_253j2d54",
+      "2025-07-18",
+      "2025-08-31"
+    ],
+    "filas_esperadas_spark": 28,
+    "estado": "Control local; pendiente ejecuci\u00f3n real en Astra"
+  }
+]

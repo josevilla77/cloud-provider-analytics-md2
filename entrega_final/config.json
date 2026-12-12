@@ -1,0 +1,9 @@
+{
+  "base": "/content/md2_final_jose",
+  "keyspace": "cloud_analytics_final",
+  "watermark": "90 days",
+  "percentil": 0.99,
+  "factor_iqr": 1.5,
+  "csat_min": 1,
+  "csat_max": 5
+}

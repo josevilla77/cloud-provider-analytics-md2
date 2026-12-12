@@ -1,0 +1,60 @@
+{
+  "clientes": 80,
+  "usuarios": 800,
+  "facturas_bronze": 240,
+  "tickets_bronze": 1000,
+  "eventos_bronze": 43200,
+  "eventos_silver": 40956,
+  "quarantine_eventos": 2244,
+  "quarantine_facturas": 13,
+  "quarantine_tickets": 0,
+  "costos_invalidos": 211,
+  "csat_fuera_rango": 40,
+  "marts": {
+    "org_daily_usage_by_service": 11050,
+    "revenue_by_org_month": 227,
+    "tickets_by_org_date": 984,
+    "genai_tokens_by_org_date": 848,
+    "cost_anomaly_mart": 11050,
+    "top_services_14d": 262
+  },
+  "repeticion_gold": {
+    "org_daily_usage_by_service": {
+      "antes": 11050,
+      "despues": 11050
+    },
+    "revenue_by_org_month": {
+      "antes": 227,
+      "despues": 227
+    },
+    "tickets_by_org_date": {
+      "antes": 984,
+      "despues": 984
+    },
+    "genai_tokens_by_org_date": {
+      "antes": 848,
+      "despues": 848
+    },
+    "cost_anomaly_mart": {
+      "antes": 11050,
+      "despues": 11050
+    },
+    "top_services_14d": {
+      "antes": 262,
+      "despues": 262
+    }
+  },
+  "stream_sin_duplicados": true,
+  "prueba_tardios": [
+    "A",
+    "B"
+  ],
+  "pruebas": {
+    "ejecutadas": 6,
+    "fallos": 0,
+    "errores": 0
+  },
+  "astra": "pendiente de ejecutar",
+  "archivos_parquet": 2917,
+  "bytes_parquet": 26109833
+}

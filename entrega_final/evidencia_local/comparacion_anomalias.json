@@ -1,0 +1,11 @@
+{
+  "filas": 11050,
+  "q1": 2.5374,
+  "q3": 17.7383,
+  "umbral_p99": 61.2773,
+  "umbral_iqr": 40.539649999999995,
+  "marcadas_p99": 111,
+  "marcadas_iqr": 466,
+  "marcadas_ambos": 111,
+  "jaccard": 0.23819742489270387
+}

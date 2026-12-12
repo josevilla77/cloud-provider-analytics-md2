@@ -8,6 +8,18 @@ Proyecto individual de **Minería de Datos II - ISTEA**.
 
 **Segunda entrega:** 18 de noviembre de 2026
 
+## Entrega final
+
+La implementación final está en [entrega_final](entrega_final/README.md).
+Su ejecución completa en Colab y Astra se verificó el 12/12/2026. Incluye el notebook
+con salidas, configuración externa, seis pruebas automáticas, cinco consultas CQL,
+resultados Parquet, diccionario de datos y arquitectura final.
+
+Las decisiones y correcciones se consolidan en [DECISIONS.md](DECISIONS.md).
+Las evidencias reales están en [evidencia](entrega_final/evidencia/).
+El [guion de defensa](entrega_final/Guion_defensa.md) acompaña la documentación
+para la llamada con el profesor. La segunda entrega permanece conservada por separado.
+
 ## Segunda entrega
 
 La implementación ejecutable está en [entrega 2](entrega%202/README.md).

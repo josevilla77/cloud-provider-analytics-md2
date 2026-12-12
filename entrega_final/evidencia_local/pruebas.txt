@@ -1,0 +1,11 @@
+test_balance_e_identificadores (builtins.ejecutar_pruebas.<locals>.PruebasPipeline.test_balance_e_identificadores) ... ok
+test_calidad_y_variables (builtins.ejecutar_pruebas.<locals>.PruebasPipeline.test_calidad_y_variables) ... ok
+test_claves_gold_y_costos (builtins.ejecutar_pruebas.<locals>.PruebasPipeline.test_claves_gold_y_costos) ... ok
+test_genai_y_comparacion (builtins.ejecutar_pruebas.<locals>.PruebasPipeline.test_genai_y_comparacion) ... ok
+test_revenue_contra_csv_original (builtins.ejecutar_pruebas.<locals>.PruebasPipeline.test_revenue_contra_csv_original) ... ok
+test_tickets_y_sla (builtins.ejecutar_pruebas.<locals>.PruebasPipeline.test_tickets_y_sla) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 11.552s
+
+OK

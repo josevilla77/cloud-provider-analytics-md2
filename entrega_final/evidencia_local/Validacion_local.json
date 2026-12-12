@@ -1,0 +1,7 @@
+{
+  "estado": "Validación local completa; faltan ejecución Colab/Astra y materiales de defensa",
+  "python_local": "3.12.16",
+  "spark_local": "3.5.3",
+  "dataset_sha256": "49bdc33693426add261750a0d4e6225d3fc5f9e334dc0689786f43f8d29d1141",
+  "nota": "La comparación de ejemplos usa Spark; no es evidencia de consultas ejecutadas en Cassandra."
+}
